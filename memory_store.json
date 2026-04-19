@@ -1,0 +1,78 @@
+{
+  "user_name": null,
+  "last_intent": null,
+  "last_user_message": null,
+  "last_bot_response": null,
+  "context_text": "",
+  "profile": {},
+  "memory": {
+    "hder": "ma fhemtch mzyan, 3awed b tari9a okhra",
+    "tkelem": "ma fhemtch mzyan, 3awed b tari9a okhra",
+    "chkon nta": "ma fhemtch mzyan, 3awed b tari9a okhra",
+    "hdar wajdia": "ana m3ak, kml",
+    "salam": "واش راك 😄",
+    "cv": "fhemt, zed wdd7 lya chwiya",
+    "hello": "لاباس؟ واش راك نتا",
+    "bonjour": "واش راك 😄",
+    "fink": "wash kayn?",
+    "zrodiya": "ana hna, kml hdrtk",
+    "rwaah": "fhemt, zed wdd7 lya chwiya",
+    "makayn walo": "ana hna, kml hdrtk",
+    "salm": "ana hna, kml hdrtk"
+  },
+  "summary": "user: whda akhera | assistant: Ach kayn? | user: hder b anglais | assistant: OK, I'll speak in English then. What's up? | user: golha bl wajdia | assistant: ra7",
+  "last_topic": "general",
+  "preferences": {
+    "dialect": "wajdi"
+  },
+  "recent_turns": [
+    {
+      "role": "user",
+      "content": "la jomal kbar"
+    },
+    {
+      "role": "assistant",
+      "content": "ach kayn?"
+    },
+    {
+      "role": "user",
+      "content": "zed"
+    },
+    {
+      "role": "assistant",
+      "content": "ach kayn?"
+    },
+    {
+      "role": "user",
+      "content": "wa gol jomal kbar bl wajdia"
+    },
+    {
+      "role": "assistant",
+      "content": "ra7"
+    },
+    {
+      "role": "user",
+      "content": "whda akhera"
+    },
+    {
+      "role": "assistant",
+      "content": "Ach kayn?"
+    },
+    {
+      "role": "user",
+      "content": "hder b anglais"
+    },
+    {
+      "role": "assistant",
+      "content": "OK, I'll speak in English then. What's up?"
+    },
+    {
+      "role": "user",
+      "content": "golha bl wajdia"
+    },
+    {
+      "role": "assistant",
+      "content": "ra7"
+    }
+  ]
+}

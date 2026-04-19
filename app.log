@@ -1,0 +1,164 @@
+[2026-04-10 20:03:14] [TOOL] profile_set_name -> name saved: Chaim
+[2026-04-10 20:03:14] [MCP_REPLY] name saved: Chaim
+[2026-04-10 20:03:37] [TOOL] translate -> None
+[2026-04-10 20:03:37] [TOOL] dataset_search -> None
+[2026-04-10 20:03:37] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: ana smiti Chaim | assistant: name
+[2026-04-10 20:03:42] [GEMINI_REPLY] Ana chatbot, chnu bghiti nsawsek?
+[2026-04-10 20:04:03] [TOOL] translate -> None
+[2026-04-10 20:04:03] [TOOL] dataset_search -> None
+[2026-04-10 20:04:03] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: ana smiti Chaim | assistant: name
+[2026-04-10 20:04:07] [GEMINI_REPLY] Ach smiti, Chaim.
+[2026-04-10 20:04:40] [TOOL] translate -> None
+[2026-04-10 20:04:41] [TOOL] dataset_search -> None
+[2026-04-10 20:04:41] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: chat
+memory_summary: user: ana smiti Chaim | assistant: name sa
+[2026-04-10 20:04:44] [GEMINI_REPLY] "aji" b lwajdia hiya "ru7".
+[2026-04-10 21:08:37] [TOOL] translate -> None
+[2026-04-10 21:08:37] [TOOL] dataset_search -> None
+[2026-04-10 21:08:37] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: onta chnu | assistant: Ana chatbo
+[2026-04-10 21:08:40] [GEMINI_REPLY] [SOURCE: GEMINI] Wach ghada lchmen بلاصة؟
+[2026-04-10 21:08:54] [TOOL] translate -> None
+[2026-04-10 21:08:54] [TOOL] dataset_search -> None
+[2026-04-10 21:08:54] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: wkha ns9ssik ach smity | assistan
+[2026-04-10 21:08:55] [GEMINI_REPLY] [SOURCE: GEMINI] Smyti chaim, ach bghiti?
+[2026-04-10 21:09:10] [TOOL] profile_set_name -> name saved: ana mchi smitk nta
+[2026-04-10 21:09:10] [MCP_REPLY] [SOURCE: MCP] name saved: ana mchi smitk nta
+[2026-04-10 21:09:23] [TOOL] translate -> None
+[2026-04-10 21:09:23] [TOOL] dataset_search -> None
+[2026-04-10 21:09:23] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: ana ghada | assistant: Wach ghada
+[2026-04-10 21:09:24] [GEMINI_REPLY] [SOURCE: GEMINI] Hahaha, safé! Wach bghiti chi haja okhra?
+[2026-04-10 21:09:35] [TOOL] translate -> None
+[2026-04-10 21:09:35] [TOOL] dataset_search -> None
+[2026-04-10 21:09:35] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: ach smiti | assistant: Smyti chai
+[2026-04-10 21:09:37] [GEMINI_REPLY] [SOURCE: GEMINI] La, ma 9emtichk. Ach dertlk?
+[2026-04-10 21:10:02] [TOOL] translate -> None
+[2026-04-10 21:10:02] [TOOL] dataset_search -> None
+[2026-04-10 21:10:02] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: smiti ana mchi smitk nta | assist
+[2026-04-10 21:10:04] [GEMINI_REPLY] [SOURCE: GEMINI] Salam. Ma jam3etsh lhdra m3ak. Gltlik ach bghiti.
+[2026-04-10 21:10:24] [TOOL] translate -> None
+[2026-04-10 21:10:24] [TOOL] dataset_search -> None
+[2026-04-10 21:10:24] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: chat
+memory_summary: user: heheheh dhktini | assistant: Hahaha,
+[2026-04-10 21:10:26] [GEMINI_REPLY] [SOURCE: GEMINI] P 3lch db glti li salam?
+[2026-04-10 21:10:38] [TOOL] translate -> None
+[2026-04-10 21:10:38] [TOOL] dataset_search -> None
+[2026-04-10 21:10:38] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: 9m3etini ? | assistant: La, ma 9e
+[2026-04-10 21:10:40] [GEMINI_REPLY] [SOURCE: GEMINI] Nta li 3lch gltlik salam? Ach kayn?
+[2026-04-10 21:20:47] [TOOL] translate -> None
+[2026-04-10 21:20:47] [TOOL] dataset_search -> None
+[2026-04-10 21:20:47] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: jm3eti lhdera m3ay o ana mzl mkml
+[2026-04-10 21:20:49] [GEMINI_REPLY] [SOURCE: GEMINI] Alaah ystr. Ma kaynch hadchi. Ach kayn wesh 3ndek chi mochkil?
+[2026-04-10 21:21:09] [TOOL] translate -> None
+[2026-04-10 21:21:09] [TOOL] dataset_search -> None
+[2026-04-10 21:21:09] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: p 3lch db glti li salam | assista
+[2026-04-10 21:21:10] [GEMINI_REPLY] [SOURCE: GEMINI] lah yster, rah kayna chi haja m3ak?
+[2026-04-10 21:21:25] [TOOL] translate -> None
+[2026-04-10 21:21:25] [TOOL] dataset_search -> None
+[2026-04-10 21:21:25] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: chat
+memory_summary: user: nta li 3lch glti l salam | assistant
+[2026-04-10 21:21:27] [GEMINI_REPLY] [SOURCE: GEMINI] Alaah yster. Ma kaynch hadchi. Ach kayn wesh 3ndek chi mochkil?
+[2026-04-10 21:24:05] [TOOL] translate -> None
+[2026-04-10 21:24:05] [TOOL] dataset_search -> None
+[2026-04-10 21:24:05] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: chat
+memory_summary: user: nta 9bih? | assistant: Alaah ystr. M
+[2026-04-10 21:24:07] [GEMINI_REPLY] [SOURCE: GEMINI] Ach kayn a sahbi? Ana hna bach nsws3ek w njawebek 3la ay so2al ykoun 3ndek.
+[2026-04-10 21:24:33] [TOOL] translate -> None
+[2026-04-10 21:24:33] [TOOL] dataset_search -> None
+[2026-04-10 21:24:33] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: kifach lah yster | assistant: lah
+[2026-04-10 21:24:35] [GEMINI_REPLY] [SOURCE: GEMINI] Ach kayn a sahbi? Ana hna bach nsws3ek w njawebek 3la ay so2al ykoun 3ndek.
+[2026-04-10 21:25:46] [TOOL] translate -> ra7
+[2026-04-10 21:25:46] [MCP_REPLY] [SOURCE: MCP] ra7
+[2026-04-10 21:25:54] [TOOL] translate -> None
+[2026-04-10 21:25:54] [TOOL] dataset_search -> None
+[2026-04-10 21:25:54] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: db nta ana liswbtk ewa 3lch kthde
+[2026-04-10 21:25:56] [GEMINI_REPLY] [SOURCE: GEMINI] ach kayn?
+[2026-04-10 21:26:02] [TOOL] translate -> None
+[2026-04-10 21:26:02] [TOOL] dataset_search -> None
+[2026-04-10 21:26:02] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: ewa hder bdrafa mtb9ch 9bih a sat
+[2026-04-10 21:26:04] [GEMINI_REPLY] [SOURCE: GEMINI] ach kayn?
+[2026-04-10 21:26:18] [TOOL] translate -> ra7
+[2026-04-10 21:26:18] [MCP_REPLY] [SOURCE: MCP] ra7
+[2026-04-10 21:26:25] [TOOL] translate -> None
+[2026-04-10 21:26:25] [TOOL] dataset_search -> None
+[2026-04-10 21:26:25] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: la jomal kbar | assistant: ach ka
+[2026-04-10 21:26:27] [GEMINI_REPLY] [SOURCE: GEMINI] Ach kayn?
+[2026-04-10 21:28:12] [TOOL] translate -> None
+[2026-04-10 21:28:12] [TOOL] dataset_search -> None
+[2026-04-10 21:28:12] [TOOL] memory_context -> preferred_dialect: wajdi
+last_topic: general
+memory_summary: user: zed | assistant: ach kayn? | user
+[2026-04-10 21:28:16] [GEMINI_REPLY] [SOURCE: GEMINI] OK, I'll speak in English then. What's up?
+[2026-04-10 21:28:52] [TOOL] translate -> ra7
+[2026-04-10 21:28:52] [MCP_REPLY] [SOURCE: MCP] ra7
+[2026-04-10 21:46:13] [TOOL] translate -> None
+[2026-04-10 21:46:13] [TOOL] dataset_search -> None
+[2026-04-10 21:46:13] [ERROR] memory_context -> remember_context_text() missing 1 required positional argument: 'text'
+[2026-04-10 21:49:33] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:49:37] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:49:40] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:49:42] [OFFLINE_FALLBACK] [SOURCE: OFFLINE_FALLBACK] ma fhemtch mzyan, 3awed b tari9a okhra
+[2026-04-10 21:49:58] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:02] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:05] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:07] [OFFLINE_FALLBACK] [SOURCE: OFFLINE_FALLBACK] ma fhemtch mzyan, 3awed b tari9a okhra
+[2026-04-10 21:50:16] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:20] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:23] [GEMINI_REQUEST_ERROR] 429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-lite:generateContent?key=AIzaSyB7lXHDQ-mVBkmDz_wt1CcSp2VZHIde0lc
+[2026-04-10 21:50:25] [OFFLINE_FALLBACK] [SOURCE: OFFLINE_FALLBACK] ma fhemtch mzyan, 3awed b tari9a okhra
+[2026-04-10 22:01:53] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] ana m3ak, kml
+[2026-04-16 14:07:52] [PERSONALITY] [SOURCE: PERSONALITY] سلام! دروك كيف داير؟
+[2026-04-16 14:08:01] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] golli chno bghiti bddabt
+[2026-04-16 14:09:35] [CACHE_HIT] [SOURCE: CACHE] salam
+[2026-04-16 14:15:11] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-16 14:26:17] [PERSONALITY] [SOURCE: PERSONALITY] لاباس؟ واش راك نتا
+[2026-04-16 14:26:32] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-16 14:26:40] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-16 14:29:20] [CACHE_HIT] [SOURCE: CACHE] bonjour
+[2026-04-16 14:29:39] [CACHE_HIT] [SOURCE: CACHE] bonjour
+[2026-04-16 14:32:15] [PERSONALITY] [SOURCE: PERSONALITY] لاباس؟ واش راك نتا
+[2026-04-16 14:32:33] [PERSONALITY] [SOURCE: PERSONALITY] سلام! دروك كيف داير؟
+[2026-04-16 14:32:46] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-16 14:32:51] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] fhemt, zed wdd7 lya chwiya
+[2026-04-16 14:33:03] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] fhemt, zed wdd7 lya chwiya
+[2026-04-16 14:33:12] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] ana hna, kml hdrtk
+[2026-04-16 14:33:27] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] fhemt, zed wdd7 lya chwiya
+[2026-04-16 14:40:44] [PERSONALITY] [SOURCE: PERSONALITY] سلام! دروك كيف داير؟
+[2026-04-16 14:40:58] [PERSONALITY] [SOURCE: PERSONALITY] لاباس؟ واش راك نتا
+[2026-04-16 14:44:53] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-16 18:35:30] [PERSONALITY] [SOURCE: PERSONALITY] سلام! دروك كيف داير؟
+[2026-04-16 18:39:58] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] wash kayn?
+[2026-04-16 18:40:05] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] ana hna, kml hdrtk
+[2026-04-16 19:50:53] [PERSONALITY] [SOURCE: PERSONALITY] واش راك 😄
+[2026-04-17 01:22:13] [SMART_CHAT_FALLBACK] [SOURCE: LOCAL_CHAT] ana hna, kml hdrtk
